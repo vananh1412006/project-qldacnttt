@@ -72,7 +72,7 @@ Dự án tập trung thực hiện các hạng mục sau:
 
 ### 4.2. Các ràng buộc (Constraints)
 
-| Loại ràng buộc | Mô tả chi tiết |
+| Loại ràng buộc | Mô tả chi tiết
 | :--- | :--- |
 | **Thời gian** | Dự án phải hoàn thành trọn vẹn trong thời lượng của học phần Quản Lý Dự Án CNTT (khoảng 12–14 tuần trong học kỳ), tuân thủ đúng các mốc nộp bài từng giai đoạn do giảng viên giao. |
 | **Nhân lực** | Nhóm gồm đúng 4 sinh viên lớp 66HTTT2 (`Ngô Vân Anh - PM`, `Nguyễn Minh Thuận - BA`, `Nguyễn Cao Phước - Dev`, `Đỗ Gia Khang - QA`), mỗi thành viên đều phải kiêm nhiệm phối hợp công việc học tập các môn khác. |
