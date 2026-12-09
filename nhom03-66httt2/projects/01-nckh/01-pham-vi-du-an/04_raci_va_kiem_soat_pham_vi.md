@@ -5,7 +5,6 @@
 - **Giảng viên hướng dẫn:** TS. Đỗ Oanh Cường
 - **Người phụ trách tài liệu:** Đỗ Gia Khang (MSV: `2451160795` — Vai trò: QA)
 
----
 
 ## 1. Ma trận phân công trách nhiệm (RACI Matrix)
 
