@@ -3,9 +3,9 @@
 - **Tên dự án:** Quản lý khóa học online
 - **Nhóm thực hiện:** Nhóm 03 (`nhom03-66httt2`) — Lớp 66HTTT2
 - **Giảng viên hướng dẫn:** TS. Đỗ Oanh Cường
-- **Người phụ trách tài liệu:** Nguyễn Minh Thuận (MSV: `2451160833` — Vai trò: BA)
+- **Người phụ trách tài liệu:** Nguyễn Minh Thuận (MSV: `2451160833` — Vai trò: BA) 
 
----
+----
 
 ## 1. Mục đích của tuyên bố phạm vi
 
