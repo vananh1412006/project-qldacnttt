@@ -46,4 +46,3 @@ nhom03-66httt2/
 - **Môi trường phát triển sản phẩm dự kiến:** Python (PyTorch / TensorFlow, librosa, numpy, scikit-learn), Backend API (FastAPI / Flask), Giao diện Web Demo (HTML/CSS/JavaScript hoặc Streamlit/Gradio/React), Google Colab / Kaggle (GPU huấn luyện).
 ````[cite: 3]
 
-Bác chỉ việc bôi đen toàn bộ nội dung bên trong khung trên, dán vào `danhsachnhom.md` rồi commit lên là xong!
