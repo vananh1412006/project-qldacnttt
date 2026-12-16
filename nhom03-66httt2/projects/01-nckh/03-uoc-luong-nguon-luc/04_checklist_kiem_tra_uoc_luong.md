@@ -1,6 +1,7 @@
 ````markdown
 # CHECKLIST TỰ KIỂM TRA ƯỚC LƯỢNG & NGUỒN LỰC (15 TIÊU CHÍ)
 
+
 ## Nhóm A — Phạm vi và độ bao phủ
 - [x] **C01.** 100% WBS Cấp 3 In-Scope và Issue tương ứng có dòng ước lượng.  
   *Minh chứng:* `02_bang_uoc_luong_pert_wbs.md` (mục 2) ước lượng đủ 21 gói `REQ-01`–`REQ-21` ứng với Issues `#22`–`#42`[cite: 16].
