@@ -1,5 +1,5 @@
 ## 1. Thông tin chung
-- **Nhóm:** `nhom03-66httt2` (Nhóm 03 — Lớp `66HTTT2`)
+- **Nhóm:** `nhom03-66httt2` (Nhóm 03 — Lớp `66HTTT2`).
 - **Đề tài:** Phân loại cảm xúc qua giọng nói bằng mô hình học sâu (*Speech Emotion Recognition — SER*)
 - **Giai đoạn lập kế hoạch & thực thi bám sát lịch:** `2026-12-14` đến `2026-12-31` (tương đương **2.5 tuần** làm việc tập trung, quy đổi theo tuần làm việc chuẩn cho tính toán quỹ giờ)[cite: 16]
 - **Quy tắc làm tròn ước lượng PERT:** Giữ **2 chữ số thập phân** trong bảng tính (`E` và `sigma`); khi đưa `Estimate` lên GitHub Issue/Project có thể làm tròn lên **bội số 0.5 giờ** (hoặc số nguyên gần nhất) và ghi rõ trong tài liệu[cite: 16].
