@@ -7,6 +7,7 @@
 - Ràng buộc: $O \le M \le P$ (đơn vị: **giờ công**); hiển thị **2 chữ số thập phân**[cite: 16].
 - Phạm vi: Chỉ ước lượng **21 hạng mục In-Scope (`REQ-01` → `REQ-21`)** ánh xạ 1-1 với các GitHub Issues `#22`–`#42` (không đưa `REQ-22`–`REQ-24` Out-of-Scope vào ước lượng)[cite: 16].
 
+
 ## 2. Bảng ước lượng nhân lực theo từng gói WBS Cấp 3 (`#22`–`#42`)
 
 | WBS | Issue | Tên gói công việc | O | M | P | E | sigma | Người phụ trách | Basis of Estimates |
