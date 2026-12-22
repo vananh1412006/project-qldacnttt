@@ -1,5 +1,6 @@
 # 04. CHECKLIST TỰ KIỂM TRA LỊCH BIỂU & ĐƯỜNG GĂNG (15 TIÊU CHÍ S01–S15)
 
+
 - **Nhóm thực hiện:** `nhom03-66httt2` — Đề tài: *Phân loại cảm xúc qua giọng nói bằng mô hình học sâu (SER — Loại B, AI/ML)*
 - **Người phụ trách tài liệu (Task 04):** Đỗ Gia Khang (`khangdo9906` — QA)
 - **Quy ước đánh dấu:** `[x]` = Đã hoàn tất và đối chiếu chính xác trong hồ sơ; `[ ]` = Chờ thực hiện bước đồng bộ trên giao diện GitHub Projects / chụp ảnh `roadmap_baseline.png` / đẩy commit cá nhân `[task04]`.
