@@ -1,5 +1,6 @@
 # 01. QUAN HỆ PHỤ THUỘC PDM VÀ QUY ĐỔI THỜI LƯỢNG (EFFORT -> DURATION)
 
+
 - **Nhóm thực hiện:** `nhom03-66httt2` (Nhóm 03 — Lớp `66HTTT2`)
 - **Giảng viên hướng dẫn:** TS. Đỗ Oanh Cường
 - **Đề tài:** Phân loại cảm xúc qua giọng nói bằng mô hình học sâu (*Speech Emotion Recognition — SER*, Loại B — AI/ML Prototype)
