@@ -1,5 +1,6 @@
 # 03. BIỂU ĐỒ GANTT, NÉN TIẾN ĐỘ VÀ CHỐT SCHEDULE BASELINE
 
+
 - **Nhóm thực hiện:** `nhom03-66httt2` (Nhóm 03 — Lớp `66HTTT2`)
 - **Đề tài:** Phân loại cảm xúc qua giọng nói bằng mô hình học sâu (*Speech Emotion Recognition — SER*)
 - **Người phụ trách tài liệu (Task 04):** Nguyễn Minh Thuận (`mthuan07` — BA)
